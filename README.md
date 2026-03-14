@@ -2,6 +2,54 @@
 
 A beautiful social media Flutter application with a reel-style vertical feed, built with clean architecture and smooth animations.
 
+## Quick Setup (Current)
+
+### Prerequisites
+
+- Flutter 3.38+
+- Dart 3.10+
+- Android Studio or VS Code
+- For iOS: macOS + Xcode (iOS builds do not run on Windows)
+
+### 1) Install dependencies
+
+```bash
+flutter pub get
+```
+
+### 2) Run on Android / Windows / Web
+
+```bash
+flutter devices
+flutter run -d <device_id>
+```
+
+Common examples:
+
+```bash
+flutter run -d android
+flutter run -d windows
+flutter run -d chrome
+```
+
+### 3) Run on iOS (macOS only)
+
+```bash
+flutter create --platforms=ios .
+cd ios && pod install && cd ..
+flutter run -d ios
+```
+
+### 4) Release builds
+
+```bash
+flutter build apk --release
+flutter build appbundle --release
+flutter build web --release
+```
+
+For iOS release, use Xcode on macOS to sign and archive.
+
 ## 🎯 Features
 
 ### Core Features
